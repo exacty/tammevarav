@@ -112,6 +112,8 @@
     var path = function (o, h) { var d = 'M' + P(o).replace(/ /g, 'L') + 'Z'; (h || []).forEach(function (r) { d += 'M' + P(r).replace(/ /g, 'L') + 'Z'; }); return d; };
     var O = D.orthoHi, h = '<image href="ortho-hi.jpg" x="' + O.x0 + '" y="' + (-O.y1) + '" width="' + (O.x1 - O.x0) + '" height="' + (O.y1 - O.y0) + '" preserveAspectRatio="none"/><rect class="dim" x="' + O.x0 + '" y="' + (-O.y1) + '" width="600" height="600"/>';
     [1, 2, 3].forEach(function (s) { D.road[s].asphalt.forEach(function (r) { h += '<path class="asph rs' + s + '" fill-rule="evenodd" d="' + path(r.o, r.h) + '"/>'; }); });
+    (D.road[3].lane || []).forEach(function (r) { h += '<path class="lane" fill-rule="evenodd" d="' + path(r.o, r.h) + '"/>'; });
+    (D.road[3].edge || []).forEach(function (e) { h += '<polyline class="e21" points="' + P(e) + '"/>'; });
     D.plots.forEach(function (p) { h += '<g data-id="' + p.id + '" class="pl ' + (p.hot ? 'hot' : 's' + p.stage) + (p.type === 'OT' ? ' ot' : '') + '"><polygon points="' + P(p.poly) + '"/>' + (p.build ? '<polygon class="bld" points="' + P(p.build) + '"/>' : '') + '</g>'; });
     D.zone.forEach(function (z) { h += '<polygon class="zone" points="' + P(z) + '"/>'; });
     h += '<polygon class="leis" points="' + P(D.leisure.poly) + '"/><polyline class="hw" points="' + P(D.hwy) + '"/>' + (D.ctxroads || []).map(function (r) { return '<polyline class="cr" style="stroke-width:' + r.w + '" points="' + P(r.p) + '"/>'; }).join('') + '<polyline class="kt" points="' + P(D.kergtee) + '"/>';
@@ -122,7 +124,7 @@
   }
 
   /* ---------- olek ---------- */
-  var CAP = { 1: 'Tammesalu valmis: põhitänav, metsaäär ja esimesed neli krunti. Katkendjoonega krundid tulevad järgmistes etappides.', 2: 'Tammesalu ja Päikeseaed valmis: lisandunud on lõunapoolne kvartal ning vaba aja ala jalgpalliväljakuga.', 3: 'Kõik kolm etappi valmis: tänav ulatub maanteeäärse valgustatud kergliiklusteeni.' };
+  var CAP = { 1: 'Tammesalu valmis: põhitänav, metsaäär ja esimesed neli krunti. Katkendjoonega krundid tulevad järgmistes etappides.', 2: 'Tammesalu ja Päikeseaed valmis: lisandunud on lõunapoolne kvartal ning vaba aja ala jalgpalliväljakuga.', 3: 'Kõik kolm etappi valmis: tänav ulatub maanteeäärse valgustatud kergliiklusteeni. Tänavad on 2-1 lahendusega: sõidurada keskel, servades ribad jalakäijale ja ratturile.' };
   function applyState() {
     if (state.mode === 'evening') state.stage = 3;
     $$('[data-stage]').forEach(function (b) { var on = +b.dataset.stage === state.stage; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
