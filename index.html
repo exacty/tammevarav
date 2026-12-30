@@ -119,14 +119,14 @@ section{padding:clamp(60px,8vw,112px) 0}.lead{max-width:60ch;color:var(--muted);
 .where-h p{color:#45443f;font-size:1.05rem;max-width:52ch}
 .locmap{position:relative;overflow:hidden;background:#e9e4d2;border:1px solid var(--line)}
 .locmap .in{position:relative}
-.locmap img{display:block;width:100%;height:auto;aspect-ratio:2408/1505;filter:saturate(.62) contrast(.96) brightness(1.02)}
+.locmap img{display:block;width:100%;height:auto;aspect-ratio:1644/1178;filter:saturate(.62) contrast(.96) brightness(1.02)}
 .locmap svg{position:absolute;inset:0;width:100%;height:100%}
-.locmap .ring{fill:none;stroke:#191a18;stroke-opacity:.55;stroke-width:2.2;stroke-dasharray:10 9}
-.locmap .rl{font:500 26px var(--body);fill:#191a18;text-anchor:middle;paint-order:stroke;stroke:#fbfaf7;stroke-width:7px;stroke-linejoin:round}
-.locmap .ln{stroke:#191a18;stroke-width:3;stroke-dasharray:3 9;stroke-linecap:round}
-.locmap .pl{font:600 34px var(--body);letter-spacing:.04em;fill:#191a18;paint-order:stroke;stroke:#fbfaf7;stroke-width:9px;stroke-linejoin:round}
-.locmap .pl.sm{font-weight:500;font-size:27px;letter-spacing:0}.locmap .pl.big{font-size:54px;letter-spacing:.22em;font-weight:500}
-.locmap .tag rect{fill:#191a18}.locmap .tag text{font:600 34px var(--body);letter-spacing:.16em;fill:#fbfaf7}
+.locmap .ring{fill:none;stroke:#191a18;stroke-opacity:.55;stroke-width:1.6;stroke-dasharray:7 6}
+.locmap .rl{font:500 18px var(--body);fill:#191a18;text-anchor:middle;paint-order:stroke;stroke:#fbfaf7;stroke-width:5px;stroke-linejoin:round}
+.locmap .ln{stroke:#191a18;stroke-width:2.2;stroke-dasharray:2 6;stroke-linecap:round}
+.locmap .pl{font:600 24px var(--body);letter-spacing:.04em;fill:#191a18;paint-order:stroke;stroke:#fbfaf7;stroke-width:6px;stroke-linejoin:round}
+.locmap .pl.sm{font-weight:500;font-size:19px;letter-spacing:0}.locmap .pl.big{font-size:40px;letter-spacing:.22em;font-weight:500}
+.locmap .tag rect{fill:#191a18}.locmap .tag text{font:600 24px var(--body);letter-spacing:.16em;fill:#fbfaf7}
 .locmap .tag path{fill:#191a18}
 .where-f{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:baseline;margin-top:16px;font-size:.98rem;color:#45443f}
 .where-f b{font:500 1.35rem var(--disp);color:var(--ink);margin-right:.35em}
@@ -142,17 +142,18 @@ section{padding:clamp(60px,8vw,112px) 0}.lead{max-width:60ch;color:var(--muted);
       <p>Tammevärav asub Piira külas Vinni vallas, kohe Rakvere linna piiri taga Rakvere–Rannapungerja maantee ääres. Linna sõidad viie minutiga, maantee kõrval kulgeb valgustatud kergliiklustee.</p>
     </div>
     <div class="locmap" id="locmap"><div class="in">
-      <img src="asukoht.jpg" width="2408" height="1505" loading="lazy" alt="Kaart: Tammevärav Rakvere linna idapiiril Rannapungerja maantee ääres, kesklinnast 2,7 km õhujoont">
-      <svg viewBox="0 0 2408 1505" aria-hidden="true">
-        <circle class="ring" cx="969" cy="609" r="222"/><circle class="ring" cx="969" cy="609" r="444"/><circle class="ring" cx="969" cy="609" r="667"/>
-        <text class="rl" x="969" y="1066">2 km</text><text class="rl" x="969" y="1289">3 km</text><text class="rl" x="969" y="844">1 km</text>
-        <text class="pl big" x="330" y="120" text-anchor="middle">RAKVERE</text><text class="pl sm" x="1426" y="722" text-anchor="middle">Vetiku</text><text class="pl sm" x="1649" y="1150" text-anchor="middle">Mõdriku</text><text class="pl sm" x="1215" y="668" transform="rotate(27 1215 668)" text-anchor="middle">Rannapungerja mnt</text><line class="ln" x1="600" y1="282" x2="950" y2="594"/>
-        <circle cx="600" cy="282" r="13" fill="#191a18" stroke="#fbfaf7" stroke-width="5"/>
-        <text class="pl sm" x="578" y="246" text-anchor="end">Rakvere kesklinn</text>
-        <g class="tag" transform="translate(969 609)"><circle r="30" fill="#b89766" fill-opacity=".35"/><circle r="15" fill="#b4553a" stroke="#fbfaf7" stroke-width="6"/><path d="M0 -24 l-14 -22 h28z"/><rect x="-178" y="-112" width="356" height="68"/><text x="0" y="-66" text-anchor="middle">TAMMEVÄRAV</text></g>
+      <img src="asukoht.jpg" width="1644" height="1178" loading="lazy" alt="Kaart: kogu Rakvere linn ja Tammevärav selle idapiiril Rannapungerja maantee ääres, kesklinnast 2,7 km õhujoont">
+      <svg viewBox="0 0 1644 1178" aria-hidden="true">
+        <circle class="ring" cx="1065" cy="900" r="222"/><circle class="ring" cx="1065" cy="900" r="444"/><circle class="ring" cx="1065" cy="900" r="667"/>
+        <text class="rl" x="856" y="982">1 km</text><text class="rl" x="648" y="1058">2 km</text><text class="rl" x="438" y="1133">3 km</text>
+        <text class="pl big" x="250" y="560" text-anchor="middle">RAKVERE</text><text class="pl sm" x="1250" y="1000" transform="rotate(26 1250 1000)" text-anchor="middle">Rannapungerja mnt</text>
+        <line class="ln" x1="556" y1="582.2" x2="1049" y2="890"/>
+        <circle cx="556" cy="582.2" r="9" fill="#191a18" stroke="#fbfaf7" stroke-width="3.5"/>
+        <text class="pl sm" x="540" y="564.2" text-anchor="end">Rakvere kesklinn</text>
+        <g class="tag" transform="translate(1065 900)"><circle r="21" fill="#b89766" fill-opacity=".35"/><circle r="11" fill="#b4553a" stroke="#fbfaf7" stroke-width="4"/><path d="M0 -17 l-10 -15 h20z"/><rect x="-124" y="-80" width="248" height="48"/><text x="0" y="-47" text-anchor="middle">TAMMEVÄRAV</text></g>
       </svg>
     </div></div>
-    <div class="where-f"><span><b>3,1 km</b>keskväljakuni, autoga 6 min</span><span><b>700 m</b>tanklapoeni</span><span><b>450 m</b>bussipeatuseni</span><a href="https://www.google.com/maps?q=59.3316,26.3945" target="_blank" rel="noopener">Ava Google Mapsis</a></div>
+    <div class="where-f"><span><b>3,1 km</b>keskväljakuni, autoga 6 min</span><span><b>700 m</b>tanklapoeni</span><span><b>450 m</b>bussipeatuseni</span><a href="https://www.google.com/maps?q=59.333494,26.396738" target="_blank" rel="noopener">Ava Google Mapsis</a></div>
     <p class="fine">Ringid näitavad kaugust õhujoones. Aluskaart: Maa- ja Ruumiamet.</p>
   </div>
 </section>
@@ -380,7 +381,7 @@ tbody tr{cursor:pointer}tbody tr:hover,tbody tr.hv{background:#eef1e6}tbody tr.o
     <div class="loc-grid">
       <div>
         <p class="big">Tammevärav asub Piira külas kohe Rakvere linna piiri taga. Läänes ja põhjas on tammik ja kuusik, lõunas ja idas väljakujunenud eramupiirkond. Arendusse sõidetakse Kiivitaja tänavalt.</p>
-        <p class="coords">59,3316° N · 26,3945° E · Piira küla, Vinni vald</p>
+        <p class="coords">59,3335° N · 26,3967° E · Piira küla, Vinni vald</p>
       </div>
       <div>
         <ul class="dist">
@@ -539,7 +540,7 @@ td.nm small{font:400 .86rem var(--body);color:var(--muted);margin-left:.5em}
 #plan2d .hw{fill:none;stroke:#8d8f93;stroke-width:8}
 </style>
 <script src="app.js"></script>
-<script>(function(){var m=document.getElementById("locmap");if(m&&m.scrollWidth>m.clientWidth)m.scrollLeft=(m.scrollWidth*0.4024)-m.clientWidth/2;})();</script>
+<script>(function(){var m=document.getElementById("locmap");if(m&&m.scrollWidth>m.clientWidth)m.scrollLeft=(m.scrollWidth*0.52)-m.clientWidth/2;})();</script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
